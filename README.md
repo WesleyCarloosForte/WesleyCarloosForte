@@ -36,6 +36,16 @@
 | [**POS para gastronomía**](https://tembiu.owlscode.com) 🔗 | Punto de venta multi-tenant con cocina en tiempo real, varias cajas y stock | .NET 10 · SignalR · Angular · PostgreSQL · Traefik |
 | **Gestión de comisiones y metas** | Cálculo, distribución y aprobación de comisiones de venta, con sincronización de datos | .NET 10 · Angular · Oracle · PostgreSQL |
 | **Comisiones para guías de turismo** | Visitas, pasajeros, compras, metas y reportes en PDF y Excel | .NET · React · PostgreSQL · Oracle |
+| **Cartelería digital para TVs** | Reproductor para pantallas en Android TV y Windows, gestionado desde un panel central | .NET 10 · .NET MAUI · SignalR · Android |
+
+### 📺 Cartelería digital para TVs
+
+Aplicación que convierte televisores y PC en pantallas de publicidad e información, administradas en forma remota.
+
+- **Gestión central:** cada pantalla recibe en tiempo real su contenido y respeta la programación por horarios.
+- **Funcionamiento continuo:** guarda los archivos en el equipo, administra el espacio en disco y se reinicia sola ante fallas.
+- **Modo kiosco:** arranca al encender el equipo y se maneja con el control remoto.
+- **Monitoreo:** cada equipo informa su estado al panel.
 
 ## 🚀 Proyectos propios
 
@@ -51,9 +61,7 @@
 ## 📂 Código público
 
 - [**Plantilla empresarial .NET + Angular + PostgreSQL**](https://github.com/WesleyCarloosForte/nterprise-dotnet-angular-template): Clean Architecture, control de licencias y flujo de trabajo con agentes de IA.
-- [**ProductManager**](https://github.com/WesleyCarloosForte/ProductManager): backend en .NET 8 con arquitectura limpia para productos y categorías.
-- [**BibliotecaAPI**](https://github.com/WesleyCarloosForte/BibliotecaAPI): API REST en C# para una biblioteca, con colección de Postman.
-
+  
 ## ⚙️ Cómo trabajo
 
 - **Arquitectura:** Clean Architecture, DDD y CQRS.
