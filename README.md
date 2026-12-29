@@ -59,6 +59,11 @@ Aplicación que convierte televisores y PC en pantallas de publicidad e informac
 
 ### 🗂️ Folio: gestión documental
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/folio-logo-dark.svg" />
+  <img src="assets/folio-logo.svg" alt="Logo de Folio" width="200" />
+</picture>
+
 Sistema web privado para cargar, encontrar y compartir documentos, y seguir expedientes de principio a fin. En desarrollo.
 
 - **Expedientes con tareas:** plantillas reutilizables, responsables, y evidencia o aprobación cuando la tarea lo exige.
