@@ -51,10 +51,7 @@ Aplicación que convierte televisores y PC en pantallas de publicidad e informac
 
 | Proyecto | Qué hace | Tecnología |
 |---|---|---|
-| <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/folio-logo-dark.svg" />
-  <img src="assets/folio-logo.svg" alt="Logo de Folio" width="100" />
-</picture>
+| Folio
  | Gestión documental para empresas y municipalidades: archivos, expedientes, permisos y auditoría | .NET 10 · Angular 22 · PostgreSQL 18 · S3 |
 | **Facturación electrónica** | Documentos electrónicos para SIFEN, con firma digital XML y QR | .NET 10 · Angular · PostgreSQL · OpenIddict |
 | **Inventario patrimonial municipal** | Bienes con QR, asignaciones, mantenimiento, bajas e informes en PDF y Excel | .NET 10 · Angular · PostgreSQL |
