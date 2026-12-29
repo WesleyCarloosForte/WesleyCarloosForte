@@ -51,10 +51,24 @@ Aplicación que convierte televisores y PC en pantallas de publicidad e informac
 
 | Proyecto | Qué hace | Tecnología |
 |---|---|---|
+| **Folio** 🚧 | Gestión documental para empresas y municipalidades: archivos, expedientes, permisos y auditoría | .NET 10 · Angular 22 · PostgreSQL 18 · S3 |
 | **Facturación electrónica** | Documentos electrónicos para SIFEN, con firma digital XML y QR | .NET 10 · Angular · PostgreSQL · OpenIddict |
 | **Inventario patrimonial municipal** | Bienes con QR, asignaciones, mantenimiento, bajas e informes en PDF y Excel | .NET 10 · Angular · PostgreSQL |
 | **Portal de transparencia** | Portal web de información pública | .NET 10 · Angular · PostgreSQL |
 | **Lectura de chapas** | API que localiza y lee matrículas a partir de una foto | .NET 10 · ONNX Runtime · YOLOv9 |
+
+### 🗂️ Folio: gestión documental
+
+Sistema web privado para cargar, encontrar y compartir documentos, y seguir expedientes de principio a fin. En desarrollo.
+
+- **Expedientes con tareas:** plantillas reutilizables, responsables, y evidencia o aprobación cuando la tarea lo exige.
+- **Permisos por acción:** cada función se autoriza por separado en la API, y se puede consultar quién tiene acceso a cada documento y por qué.
+- **Trabajo entre dependencias:** un área pide un documento o un acceso a otra sin exponer el resto del expediente.
+- **Documentos bajo control:** versiones, papelera, categorías, etiquetas, búsqueda global y registro de actividad.
+- **Compartir con límite:** enlaces públicos de solo lectura que vencen y se pueden revocar.
+- **Uso ágil:** cargas en segundo plano con progreso real, vista previa de PDF e imágenes, y diseño adaptado a móvil.
+- **Aislamiento por cliente:** cada uno tiene su propio despliegue y su propia base de datos, con pruebas automáticas que verifican que no se crucen.
+- **Base técnica:** CQRS con mediador propio, control de concurrencia e idempotencia en la API, y almacenamiento compatible con S3.
 
 <sub>La mayoría del código de estos proyectos es privado.</sub>
 
