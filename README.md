@@ -51,13 +51,11 @@ Aplicación que convierte televisores y PC en pantallas de publicidad e informac
 
 | Proyecto | Qué hace | Tecnología |
 |---|---|---|
-| Folio
- | Gestión documental para empresas y municipalidades: archivos, expedientes, permisos y auditoría | .NET 10 · Angular 22 · PostgreSQL 18 · S3 |
+| **Folio**   | Gestión documental para empresas y municipalidades: archivos, expedientes, permisos y auditoría | .NET 10 · Angular 22 · PostgreSQL 18 · S3 |
 | **Facturación electrónica** | Documentos electrónicos para SIFEN, con firma digital XML y QR | .NET 10 · Angular · PostgreSQL · OpenIddict |
 | **Inventario patrimonial municipal** | Bienes con QR, asignaciones, mantenimiento, bajas e informes en PDF y Excel | .NET 10 · Angular · PostgreSQL |
 | **Portal de transparencia** | Portal web de información pública | .NET 10 · Angular · PostgreSQL |
 | **Lectura de chapas** | API que localiza y lee matrículas a partir de una foto | .NET 10 · ONNX Runtime · YOLOv9 |
-
 
 ## 📂 Código público
 
